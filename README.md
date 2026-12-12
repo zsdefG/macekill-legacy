@@ -1,5 +1,7 @@
 # MaceKill Legacy Archive
 
+> 中文文档 / Chinese: [README.zh-CN.md](README.zh-CN.md)
+
 Archived builds of the MaceKill family, kept for anyone who needs to roll back or reproduce an old setup. **Nothing here is maintained**; the current versions live in the individual repositories.
 
 | Mod | Repository | Archived versions |
